@@ -1,6 +1,7 @@
 # Changes
 
 ## Unreleased
+<!-- no-announce -->
 - The first version of SCHLAFWAGEN, a slow opto compressor with a tube [major]
 - One knob, PEAK REDUCTION, and a city passing by the train window
 - The light cell forgets in two steps and remembers how long it was bright: MEMORY sets how long
